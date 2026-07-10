@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>B2B → B2C 리브랜딩 전략 인포그래픽 | RéalRéal</title>
+<meta name="description" content="B2B 기반 1인 뷰티 기업이 B2C 시장으로 성공적으로 전환하기 위한 6단계 실전 전략 인포그래픽">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+KR:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-primary: #0a0a0f;
+    --bg-secondary: #12121a;
+    --bg-card: #1a1a2e;
+    --bg-card-hover: #222240;
+    --accent-gold: #d4a853;
+    --accent-gold-light: #f0d080;
+    --accent-emerald: #34d399;
+    --accent-rose: #f472b6;
+    --accent-sky: #38bdf8;
+    --accent-violet: #a78bfa;
+    --accent-amber: #fbbf24;
+    --text-primary: #f1f5f9;
+    --text-secondary: #94a3b8;
+    --text-muted: #64748b;
+    --border-subtle: rgba(255,255,255,0.06);
+    --glass: rgba(255,255,255,0.03);
+    --shadow-glow: 0 0 60px rgba(212,168,83,0.08);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+  }
+
+  body {
+    font-family: 'Noto Sans KR', 'Inter', -apple-system, sans-serif;
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* ─── HERO ─── */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -40%;
+    left: -20%;
+    width: 140%;
+    height: 140%;
+    background: radial-gradient(ellipse at 30% 50%, rgba(212,168,83,0.06) 0%, transparent 60%),
+                radial-gradient(ellipse at 70% 30%, rgba(164,120,240,0.04) 0%, transparent 50%);
+    animation: heroGlow 12s ease-in-out infinite alternate;
+  }
+
+  @keyframes heroGlow {
+    0% { transform: translate(0, 0) scale(1); }
+    100% { transform: translate(2%, -3%) scale(1.05); }
+  }
+
+  .hero-badge {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1.2rem;
+    border: 1px solid rgba(212,168,83,0.3);
+    border-radius: 100px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--accent-gold);
+    margin-bottom: 2rem;
+    backdrop-filter: blur(10px);
+    background: rgba(212,168,83,0.05);
+  }
+
+  .hero-badge::before {
+    content: '';
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--accent-gold);
+    animation: pulse 2s ease-in-out infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.4; transform: scale(0.8); }
+  }
+
+  .hero h1 {
+    position: relative;
+    font-size: clamp(2.2rem, 5.5vw, 4.5rem);
+    font-weight: 900;
+    line-height: 1.15;
+    letter-spacing: -0.03em;
+    margin-bottom: 1.5rem;
+    max-width: 900px;
+  }
+
+  .hero h1 .gradient-text {
+    background: linear-gradient(135deg, var(--accent-gold) 0%, var(--accent-gold-light) 50%, var(--accent-gold) 100%);
+    background-size: 200% 200%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: shimmer 4s ease-in-out infinite;
+  }
+
+  @keyframes shimmer {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+  }
+
+  .hero-sub {
+    position: relative;
+    font-size: clamp(1rem, 2vw, 1.25rem);
+    color: var(--text-secondary);
+    max-width: 640px;
+    font-weight: 300;
+    line-height: 1.8;
+    margin-bottom: 2.5rem;
+  }
+
+  .hero-formula {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 1.5rem 2rem;
+    background: var(--glass);
+    border: 1px solid var(--border-subtle);
+    border-radius: 16px;
+    backdrop-filter: blur(20px);
+    margin-bottom: 3rem;
+    max-width: 800px;
+  }
+
+  .formula-step {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--text-primary);
+    padding: 0.4rem 0.8rem;
+    background: rgba(255,255,255,0.04);
+    border-radius: 8px;
+  }
+
+  .formula-arrow {
+    color: var(--accent-gold);
+    font-size: 1.2rem;
+    font-weight: 300;
+  }
+
+  .scroll-cue {
+    position: relative;
+    margin-top: 2rem;
+    animation: bounce 2.5s ease-in-out infinite;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+  }
+
+  @keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(8px); }
+  }
+
+  /* ─── LAYOUT ─── */
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+  }
+
+  section {
+    padding: 6rem 0;
+    position: relative;
+  }
+
+  .section-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent-gold);
+    margin-bottom: 1rem;
+    padding: 0.3rem 0.8rem;
+    border: 1px solid rgba(212,168,83,0.2);
+    border-radius: 4px;
+    background: rgba(212,168,83,0.04);
+  }
+
+  .section-title {
+    font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+    font-weight: 800;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+    margin-bottom: 1rem;
+  }
+
+  .section-desc {
+    font-size: 1.05rem;
+    color: var(--text-secondary);
+    max-width: 700px;
+    font-weight: 300;
+    margin-bottom: 3rem;
+  }
+
+  /* ─── DIVIDER ─── */
+  .divider {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--border-subtle), rgba(212,168,83,0.15), var(--border-subtle), transparent);
+  }
+
+  /* ─── 3 FATAL MISTAKES ─── */
+  .mistakes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .mistake-card {
+    padding: 2rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 16px;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .mistake-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 3px;
+    background: linear-gradient(90deg, #ef4444, #f97316);
+    opacity: 0.7;
+  }
+
+  .mistake-card:hover {
+    background: var(--bg-card-hover);
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-glow);
+    border-color: rgba(239,68,68,0.15);
+  }
+
+  .mistake-num {
+    font-size: 3rem;
+    font-weight: 900;
+    color: rgba(239,68,68,0.15);
+    line-height: 1;
+    margin-bottom: 0.5rem;
+  }
+
+  .mistake-card h3 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+    color: #fca5a5;
+  }
+
+  .mistake-card p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.7;
+  }
+
+  /* ─── PHASE ROADMAP ─── */
+  .roadmap {
+    position: relative;
+  }
+
+  .roadmap::before {
+    content: '';
+    position: absolute;
+    left: 28px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: linear-gradient(180deg, var(--accent-gold), var(--accent-emerald), var(--accent-sky), var(--accent-violet), var(--accent-rose), var(--accent-amber));
+    opacity: 0.3;
+  }
+
+  .phase-item {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 3rem;
+    position: relative;
+  }
+
+  .phase-marker {
+    flex-shrink: 0;
+    width: 58px;
+    height: 58px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: 900;
+    position: relative;
+    z-index: 1;
+  }
+
+  .phase-marker.p0 { background: linear-gradient(135deg, rgba(212,168,83,0.15), rgba(212,168,83,0.05)); color: var(--accent-gold); border: 1px solid rgba(212,168,83,0.2); }
+  .phase-marker.p1 { background: linear-gradient(135deg, rgba(52,211,153,0.15), rgba(52,211,153,0.05)); color: var(--accent-emerald); border: 1px solid rgba(52,211,153,0.2); }
+  .phase-marker.p2 { background: linear-gradient(135deg, rgba(56,189,248,0.15), rgba(56,189,248,0.05)); color: var(--accent-sky); border: 1px solid rgba(56,189,248,0.2); }
+  .phase-marker.p3 { background: linear-gradient(135deg, rgba(167,139,250,0.15), rgba(167,139,250,0.05)); color: var(--accent-violet); border: 1px solid rgba(167,139,250,0.2); }
+  .phase-marker.p4 { background: linear-gradient(135deg, rgba(244,114,182,0.15), rgba(244,114,182,0.05)); color: var(--accent-rose); border: 1px solid rgba(244,114,182,0.2); }
+  .phase-marker.p5 { background: linear-gradient(135deg, rgba(251,191,36,0.15), rgba(251,191,36,0.05)); color: var(--accent-amber); border: 1px solid rgba(251,191,36,0.2); }
+
+  .phase-content {
+    flex: 1;
+    padding: 1.5rem 2rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 16px;
+    transition: all 0.4s ease;
+  }
+
+  .phase-content:hover {
+    background: var(--bg-card-hover);
+    border-color: rgba(255,255,255,0.08);
+    transform: translateX(4px);
+  }
+
+  .phase-content .phase-label {
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 0.3rem;
+  }
+
+  .phase-content h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+  }
+
+  .phase-content .phase-period {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    margin-bottom: 0.75rem;
+    font-weight: 500;
+  }
+
+  .phase-content p {
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+    line-height: 1.7;
+  }
+
+  .phase-output {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    margin-top: 0.75rem;
+    padding: 0.25rem 0.6rem;
+    border-radius: 6px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid var(--border-subtle);
+    color: var(--text-secondary);
+  }
+
+  /* ─── TRADEMARK WEAPONS ─── */
+  .tm-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .tm-card {
+    padding: 2rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 16px;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .tm-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0;
+    width: 100%; height: 3px;
+    opacity: 0.6;
+  }
+
+  .tm-card:nth-child(1)::after { background: linear-gradient(90deg, var(--accent-gold), var(--accent-amber)); }
+  .tm-card:nth-child(2)::after { background: linear-gradient(90deg, var(--accent-emerald), #10b981); }
+  .tm-card:nth-child(3)::after { background: linear-gradient(90deg, var(--accent-sky), #06b6d4); }
+  .tm-card:nth-child(4)::after { background: linear-gradient(90deg, var(--accent-violet), #8b5cf6); }
+  .tm-card:nth-child(5)::after { background: linear-gradient(90deg, var(--accent-rose), #ec4899); }
+
+  .tm-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-glow);
+    background: var(--bg-card-hover);
+  }
+
+  .tm-icon {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+
+  .tm-name {
+    font-size: 1.1rem;
+    font-weight: 800;
+    margin-bottom: 0.3rem;
+    letter-spacing: -0.01em;
+  }
+
+  .tm-spec {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    margin-bottom: 0.75rem;
+    font-weight: 500;
+  }
+
+  .tm-card p {
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+    line-height: 1.7;
+  }
+
+  /* ─── FUNNEL DUAL-TRACK ─── */
+  .funnel-wrap {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+
+  .funnel-track {
+    padding: 2.5rem;
+    border-radius: 20px;
+    border: 1px solid var(--border-subtle);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .funnel-track.cold {
+    background: linear-gradient(160deg, rgba(239,68,68,0.06), var(--bg-card));
+    border-color: rgba(239,68,68,0.1);
+  }
+
+  .funnel-track.warm {
+    background: linear-gradient(160deg, rgba(212,168,83,0.06), var(--bg-card));
+    border-color: rgba(212,168,83,0.1);
+  }
+
+  .funnel-track h3 {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+  }
+
+  .funnel-track.cold h3 { color: #fca5a5; }
+  .funnel-track.warm h3 { color: var(--accent-gold-light); }
+
+  .funnel-track h4 {
+    font-size: 1.3rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+  }
+
+  .funnel-track p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.8;
+  }
+
+  .funnel-example {
+    margin-top: 1.2rem;
+    padding: 1rem 1.2rem;
+    background: rgba(255,255,255,0.03);
+    border-radius: 10px;
+    border-left: 3px solid;
+    font-size: 0.85rem;
+    font-style: italic;
+    color: var(--text-secondary);
+    line-height: 1.6;
+  }
+
+  .funnel-track.cold .funnel-example { border-color: #ef4444; }
+  .funnel-track.warm .funnel-example { border-color: var(--accent-gold); }
+
+  /* ─── JOURNEY ─── */
+  .journey-flow {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+
+  .journey-step {
+    text-align: center;
+    padding: 2rem 1rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 16px;
+    position: relative;
+    transition: all 0.4s ease;
+  }
+
+  .journey-step:hover {
+    transform: translateY(-4px);
+    background: var(--bg-card-hover);
+  }
+
+  .journey-step::after {
+    content: '→';
+    position: absolute;
+    right: -0.8rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-muted);
+    font-size: 1.2rem;
+    z-index: 2;
+  }
+
+  .journey-step:last-child::after { display: none; }
+
+  .journey-icon {
+    font-size: 2rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .journey-step h4 {
+    font-size: 0.9rem;
+    font-weight: 700;
+    margin-bottom: 0.3rem;
+  }
+
+  .journey-step .journey-channel {
+    font-size: 0.72rem;
+    color: var(--accent-gold);
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+  }
+
+  .journey-step p {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+  }
+
+  /* ─── GUARDRAIL ─── */
+  .guard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .guard-card {
+    padding: 1.5rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 14px;
+    transition: all 0.3s ease;
+  }
+
+  .guard-card:hover { background: var(--bg-card-hover); }
+
+  .guard-card .guard-tag {
+    display: inline-block;
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    margin-bottom: 0.75rem;
+  }
+
+  .guard-tag.danger { background: rgba(239,68,68,0.12); color: #fca5a5; }
+  .guard-tag.safe { background: rgba(52,211,153,0.12); color: #6ee7b7; }
+  .guard-tag.caution { background: rgba(251,191,36,0.12); color: #fde68a; }
+
+  .guard-card h4 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+  }
+
+  .guard-card p {
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+  }
+
+  /* ─── FOOTER ─── */
+  .footer {
+    text-align: center;
+    padding: 4rem 2rem;
+    border-top: 1px solid var(--border-subtle);
+  }
+
+  .footer-brand {
+    font-size: 1.8rem;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.5rem;
+    background: linear-gradient(135deg, var(--accent-gold), var(--accent-gold-light));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .footer-tagline {
+    font-size: 1rem;
+    color: var(--text-muted);
+    font-weight: 300;
+    font-style: italic;
+    margin-bottom: 1.5rem;
+  }
+
+  .footer-meta {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+  }
+
+  /* ─── ANIMATIONS ─── */
+  .fade-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .fade-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 768px) {
+    .funnel-wrap { grid-template-columns: 1fr; }
+    .journey-flow { grid-template-columns: repeat(2, 1fr); }
+    .journey-step::after { display: none; }
+    .phase-item { flex-direction: column; gap: 1rem; }
+    .roadmap::before { display: none; }
+    .hero-formula { flex-direction: column; }
+    .formula-arrow { transform: rotate(90deg); }
+    section { padding: 4rem 0; }
+  }
+
+  @media (max-width: 480px) {
+    .journey-flow { grid-template-columns: 1fr; }
+    .mistakes-grid, .tm-grid, .guard-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ═══════ HERO ═══════ -->
+<section class="hero">
+  <div class="hero-badge">
+    <span></span> RÉALRÉAL STRATEGIC BLUEPRINT
+  </div>
+
+  <h1>
+    B2B의 옷을 벗고<br>
+    <span class="gradient-text">B2C로 다시 태어나는 법</span>
+  </h1>
+
+  <p class="hero-sub">
+    성분을 나열하던 공급자의 언어를 버리고,<br>
+    소비자의 감각과 삶에 스며드는 브랜드로 탈바꿈하기 위한<br>
+    <strong>6단계 실전 전략 인포그래픽</strong>
+  </p>
+
+  <div class="hero-formula">
+    <span class="formula-step">🔬 B2B 자산 (기술·스펙)</span>
+    <span class="formula-arrow">→</span>
+    <span class="formula-step">💬 소비자 언어로 번역</span>
+    <span class="formula-arrow">→</span>
+    <span class="formula-step">🌿 일상 리추얼에 이식</span>
+    <span class="formula-arrow">→</span>
+    <span class="formula-step">✨ 삶의 질 가치로 격상</span>
+  </div>
+
+  <div class="scroll-cue">
+    ↓ 스크롤하여 전략 탐색
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════ 3 FATAL MISTAKES ═══════ -->
+<section id="mistakes">
+  <div class="container">
+    <div class="fade-up">
+      <span class="section-label">⚠️ WARNING</span>
+      <h2 class="section-title">B2B 브랜드가<br>B2C에서 죽는 3가지 방식</h2>
+      <p class="section-desc">전환 실패는 제품이 나빠서가 아니라, 아래 3가지 구조적 착각에서 비롯됩니다.</p>
+    </div>
+
+    <div class="mistakes-grid">
+      <div class="mistake-card fade-up">
+        <div class="mistake-num">01</div>
+        <h3>"스펙이 곧 설득이다"</h3>
+        <p>B2B 바이어는 스펙을 읽고 발주하지만, 소비자는 스펙을 읽지 않고 <strong>스크롤</strong>합니다. "96% 식물수 배합"이라는 사실 자체는 3초의 관심도 만들지 못합니다. <em>"내 삶이 어떻게 달라지는가"</em>로 번역될 때만 작동합니다.</p>
+      </div>
+
+      <div class="mistake-card fade-up">
+        <div class="mistake-num">02</div>
+        <h3>"전문 채널의 신뢰가 자동 이월된다"</h3>
+        <p>전문가 채널의 권위를 소비자 접점에서 <strong>그대로 말하면 오히려 법적 리스크</strong>가 됩니다. 화장품법은 의료인의 추천·보증 표현을 원칙적으로 금지합니다. 권위는 '직접 인용'이 아니라 <em>'검증 가능한 정황'</em>으로 재가공해야 합니다.</p>
+      </div>
+
+      <div class="mistake-card fade-up">
+        <div class="mistake-num">03</div>
+        <h3>"제품 하나를 잘 팔면 된다"</h3>
+        <p>B2B는 단일 SKU 대량 납품이 가능하지만, B2C는 고객획득비용(CAC)이 높아 <strong>재구매와 루틴 락인 없이는 구조적 적자</strong>입니다. 단일 처방이 아니라 <em>생태계(루틴)</em>를 설계해야 손익이 맞습니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════ 6 PHASE ROADMAP ═══════ -->
+<section id="roadmap">
+  <div class="container">
+    <div class="fade-up">
+      <span class="section-label">📋 ROADMAP</span>
+      <h2 class="section-title">6단계 전환 로드맵</h2>
+      <p class="section-desc">표준 24주 기준. Phase는 순차가 아니라 2주 오버랩 병렬로 실행합니다. 단, 게이트 조건 미충족 시 다음 Phase 산출물은 외부 공개하지 않습니다.</p>
+    </div>
+
+    <div class="roadmap">
+      <div class="phase-item fade-up">
+        <div class="phase-marker p0">0</div>
+        <div class="phase-content">
+          <div class="phase-label" style="color:var(--accent-gold)">PHASE 0 · 1~4주차</div>
+          <h3>팩트 감사 & 컴플라이언스 인프라</h3>
+          <p class="phase-period">번역하기 전에, 번역해도 되는 원문인지 확인하라</p>
+          <p>SSOT(팩트북) 구축, 클레임 A/B/C 3등급 분류, 금지어→대체어 사전 제정, 상표 포트폴리오 선제 확보. <strong>1인 기업은 이 단계를 가장 먼저 끝내라.</strong> 언어·감각은 나중에 고칠 수 있지만, 팩트 오류와 법 위반은 브랜드 신뢰를 소급 파괴한다.</p>
+          <span class="phase-output">📦 산출물: 팩트북, 금지어 사전, 상표 출원</span>
+        </div>
+      </div>
+
+      <div class="phase-item fade-up">
+        <div class="phase-marker p1">1</div>
+        <div class="phase-content">
+          <div class="phase-label" style="color:var(--accent-emerald)">PHASE 1 · 3~8주차</div>
+          <h3>언어 자산화 — 스펙을 '소유 가능한 단어'로</h3>
+          <p class="phase-period">경쟁사가 같은 성분을 써도, 이 '단어'는 못 쓰게 하라</p>
+          <p>5단계 네이밍 파이프라인(기술 인벤토리→편익 번역→후보 생성→상표 검증→™ 등록), 용어 이원화(B2B: 마이크로바이옴 / B2C: 스키니피케이션), 슬로건 운용 체계(중심축 1개 + 보조 N개) 확립.</p>
+          <span class="phase-output">📦 산출물: 네이밍 체계, 슬로건 체계, 용어 규정</span>
+        </div>
+      </div>
+
+      <div class="phase-item fade-up">
+        <div class="phase-marker p2">2</div>
+        <div class="phase-content">
+          <div class="phase-label" style="color:var(--accent-sky)">PHASE 2 · 5~10주차</div>
+          <h3>카테고리 창출 & 루틴 락인</h3>
+          <p class="phase-period">'더 나은 제품'이 아니라 '다른 질문'을 팔아라</p>
+          <p>신규 카테고리 4조건 검증, 히어로 SKU 선공략 → 루틴 단계 순차 증설, 회당 단가 환산 로직 설계. <strong>"얼굴엔 스킨, 머리엔 헤드스킨"</strong> — 기존 개념에 기생해 3초 만에 이해시키는 카테고리 정의.</p>
+          <span class="phase-output">📦 산출물: 카테고리 정의문, 루틴 아키텍처, 가격 구조</span>
+        </div>
+      </div>
+
+      <div class="phase-item fade-up">
+        <div class="phase-marker p3">3</div>
+        <div class="phase-content">
+          <div class="phase-label" style="color:var(--accent-violet)">PHASE 3 · 7~12주차</div>
+          <h3>B2B 권위의 검증 자산화</h3>
+          <p class="phase-period">후광은 '직접 말하면' 불법, '보여주면' 자산</p>
+          <p>신뢰 자산 인벤토리(A확정/B추진중/C사용금지), 익명적 권위 기법(실명 없이 정황으로 후광), 퍼널 위치별 검증 자산 배치 설계. 광고 심의 리젝 0건이 게이트 조건.</p>
+          <span class="phase-output">📦 산출물: 신뢰 자산 3등급표, 심의 통과 카피</span>
+        </div>
+      </div>
+
+      <div class="phase-item fade-up">
+        <div class="phase-marker p4">4</div>
+        <div class="phase-content">
+          <div class="phase-label" style="color:var(--accent-rose)">PHASE 4 · 9~16주차</div>
+          <h3>감각 경험 & 가치 소비 설계</h3>
+          <p class="phase-period">스펙은 읽히지 않지만, 감각은 기억된다</p>
+          <p>오감 자산표(구매전→개봉→사용→거치→폐기), 패키징의 '기능 명분 + 가치 서사' 이중 검증, 향(Scent)의 전략적 지위 격상. 원료 서사와 향 노트 구조의 일치성 검증.</p>
+          <span class="phase-output">📦 산출물: 오감 자산표, 패키지 명세, 향 설계서</span>
+        </div>
+      </div>
+
+      <div class="phase-item fade-up">
+        <div class="phase-marker p5">5</div>
+        <div class="phase-content">
+          <div class="phase-label" style="color:var(--accent-amber)">PHASE 5 · 13~24주차</div>
+          <h3>옴니채널 여정 & 선제 방어</h3>
+          <p class="phase-period">퍼널마다 다른 말을 하라</p>
+          <p>퍼널 이원화 카피맵(콜드↔웜), 펀딩 플레이북(팬덤 채굴→CRM 이관), 옴니채널 순환 구조, 디톡스 커뮤니케이션(결핍의 선제 방어). 첫 D2C 캠페인 론칭이 최종 게이트.</p>
+          <span class="phase-output">📦 산출물: 퍼널 카피맵, 펀딩 플레이북, 디톡스 Q&A</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════ 5 TRADEMARKS ═══════ -->
+<section id="trademarks">
+  <div class="container">
+    <div class="fade-up">
+      <span class="section-label">🛡️ 5 TRADEMARKS</span>
+      <h2 class="section-title">5대 트레이드마크 무기 체계</h2>
+      <p class="section-desc">B2B 스펙을 '소유 가능한 단어'로 번역한 결과물입니다. 경쟁사가 같은 성분을 써도, 이 단어는 복제할 수 없습니다.</p>
+    </div>
+
+    <div class="tm-grid">
+      <div class="tm-card fade-up">
+        <div class="tm-icon">🌿</div>
+        <div class="tm-name">RoScHa™</div>
+        <div class="tm-spec">Root + Scalp + Hair</div>
+        <p>뿌리·두피·모발 세 영역을 동시에 밸런싱하는 3-in-1 케어. 다단계 루틴을 하나로 단축하는 올인원 솔루션.</p>
+      </div>
+
+      <div class="tm-card fade-up">
+        <div class="tm-icon">🫧</div>
+        <div class="tm-name">Flu Bubbles™</div>
+        <div class="tm-spec">Micro-Texture Absorption</div>
+        <p>모공보다 미세한 거품 제형. 유효 성분 흡수율 2.5배 증폭. 만져보고 싶은 감각적 텍스처로 소비자를 사로잡는다.</p>
+      </div>
+
+      <div class="tm-card fade-up">
+        <div class="tm-icon">💧</div>
+        <div class="tm-name">HiRoBam™</div>
+        <div class="tm-spec">Hinoki · Rose · Bamboo</div>
+        <p>편백·장미·대나무 배합 96% 독자 식물수 베이스. 정제수 중심 처방을 배제하고 즉각적인 쿨링(-2.4℃)을 구현.</p>
+      </div>
+
+      <div class="tm-card fade-up">
+        <div class="tm-icon">🛡️</div>
+        <div class="tm-name">Nature's Shield™</div>
+        <div class="tm-spec">Self-Preserving System</div>
+        <p>화학 방부제를 완전히 배제하고 식물 유래 성분만으로 식약처 보존력 테스트를 통과한 자생 방부 시스템.</p>
+      </div>
+
+      <div class="tm-card fade-up">
+        <div class="tm-icon">♻️</div>
+        <div class="tm-name">Al-Can-Do-It™</div>
+        <div class="tm-spec">∞ Recyclable Aluminium</div>
+        <p>자외선·산소 100% 밀봉 차단 알루미늄 보틀. 욕실 인테리어가 되는 프리미엄 오브제이자 GRS 인증 친환경 패키징.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════ FUNNEL DUAL-TRACK ═══════ -->
+<section id="funnel">
+  <div class="container">
+    <div class="fade-up">
+      <span class="section-label">🎯 FUNNEL STRATEGY</span>
+      <h2 class="section-title">퍼널 이원화 — 같은 제품, 다른 말</h2>
+      <p class="section-desc">전환 초기의 최다 실패: 브랜드 철학을 콜드 트래픽에 던지는 것. 아무도 모르는 브랜드의 세계관은 스킵 대상입니다.</p>
+    </div>
+
+    <div class="funnel-wrap fade-up">
+      <div class="funnel-track cold">
+        <h3>🔴 상단 퍼널 — 콜드 트래픽</h3>
+        <h4>페인포인트가 방아쇠</h4>
+        <p>신규 유입에 추상적 리추얼 카피를 던지지 마세요. 구체적인 장면과 감각을 먼저 던지고, 해소의 끝에 리추얼을 살짝 노출합니다.</p>
+        <div class="funnel-example">
+          "오후 3시, 정수리 열감이 올라올 때<br>
+          이마를 타고 내려오는 묵은 기름 냄새가 시작될 때<br>
+          당신의 두피는 비명을 지르고 있습니다"
+        </div>
+      </div>
+
+      <div class="funnel-track warm">
+        <h3>🟡 하단 퍼널 — 웜 트래픽</h3>
+        <h4>프리미엄 리추얼 전면 배치</h4>
+        <p>이미 신뢰가 형성된 고객에게는 세계관이 락인 장치가 됩니다. 브랜드 철학을 온전히 감각적 언어로 펼칩니다.</p>
+        <div class="funnel-example">
+          "비우면 자연이 채운다.<br>
+          머리에서 시작되는, 가장 정직한 쉼.<br>
+          오늘 밤, 두피에 숲을 선물하세요"
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════ OMNI-CHANNEL JOURNEY ═══════ -->
+<section id="journey">
+  <div class="container">
+    <div class="fade-up">
+      <span class="section-label">🔄 CUSTOMER JOURNEY</span>
+      <h2 class="section-title">옴니채널 구매 여정</h2>
+      <p class="section-desc">소비자는 절대 단일 채널에서 충동 구매하지 않습니다. 4단계 여정의 각 접점에 최적화된 메시지를 배치합니다.</p>
+    </div>
+
+    <div class="journey-flow fade-up">
+      <div class="journey-step">
+        <div class="journey-icon">👁️</div>
+        <h4>발견</h4>
+        <div class="journey-channel">TikTok · Instagram Reels</div>
+        <p>투박한 UGC 숏폼으로 페인포인트 자극. Flu Bubbles™ 클로즈업, 쿨링 리액션</p>
+      </div>
+
+      <div class="journey-step">
+        <div class="journey-icon">🔍</div>
+        <h4>검증</h4>
+        <div class="journey-channel">상세페이지 · 리뷰</div>
+        <p>제3자 인증 마크, 원료 시험 수치, 와디즈 1,628% 펀딩 실적으로 신뢰 적립</p>
+      </div>
+
+      <div class="journey-step">
+        <div class="journey-icon">✋</div>
+        <h4>체험</h4>
+        <div class="journey-channel">오프라인 · 어메니티</div>
+        <p>프리미엄 호텔·편집숍에서 제품의 향·거품·질감을 직접 체험하며 확신 확보</p>
+      </div>
+
+      <div class="journey-step">
+        <div class="journey-icon">🔒</div>
+        <h4>구매 & 락인</h4>
+        <div class="journey-channel">자사몰 · 정기구독</div>
+        <p>D2C 자사몰에서 최종 구매. 정기배송 구독으로 루틴 락인과 재구매 순환</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════ GUARDRAILS ═══════ -->
+<section id="guardrails">
+  <div class="container">
+    <div class="fade-up">
+      <span class="section-label">🚧 COMPLIANCE</span>
+      <h2 class="section-title">절대 가드레일 — 쓸 수 있는 vs 못 쓰는 표현</h2>
+      <p class="section-desc">B2C 전환 시 가장 위험한 지뢰밭. "데이터가 있다"와 "광고에 쓸 수 있다"는 완전히 다른 문제입니다.</p>
+    </div>
+
+    <div class="guard-grid">
+      <div class="guard-card fade-up">
+        <span class="guard-tag safe">✅ 사용 가능</span>
+        <h4>제3자 인증 마크</h4>
+        <p>GRS(Intertek), ISO 22716 등 인증 번호·기관·범위를 정확히 표기하면 전면 사용 가능.</p>
+      </div>
+
+      <div class="guard-card fade-up">
+        <span class="guard-tag safe">✅ 사용 가능</span>
+        <h4>시장 검증 수치</h4>
+        <p>와디즈 펀딩 1,628%, 서포터 만족도 5.0 등 출처(플랫폼)와 시점을 명기하면 사용 가능.</p>
+      </div>
+
+      <div class="guard-card fade-up">
+        <span class="guard-tag caution">⚠️ 조건부</span>
+        <h4>원료 시험 수치</h4>
+        <p>쿨링 -2.4℃, 홍반 -32.1% 등은 반드시 <strong>"원료적 특성에 한함"</strong> 전제 문구를 병기해야 사용 가능.</p>
+      </div>
+
+      <div class="guard-card fade-up">
+        <span class="guard-tag danger">🚫 사용 금지</span>
+        <h4>의료인 추천 표현</h4>
+        <p>"의사가 추천하는" — 화장품법이 의료인의 추천·보증·사용 표현을 원칙적으로 금지.</p>
+      </div>
+
+      <div class="guard-card fade-up">
+        <span class="guard-tag danger">🚫 사용 금지</span>
+        <h4>안면 효과 주장</h4>
+        <p>안면 리프팅, 이마/안면 주름 개선 등 두피 제품의 안면 관련 효능 표현은 의료기기 오인 리스크.</p>
+      </div>
+
+      <div class="guard-card fade-up">
+        <span class="guard-tag danger">🚫 현시점 금지</span>
+        <h4>미확정 연구 협업</h4>
+        <p>협의·추진 중인 학술 협업을 확정 사실로 표기 금지. 실명 호명 대신 "글로벌 뷰티 과학의 흐름" 등 익명적 권위로 치환.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════ FOOTER ═══════ -->
+<footer class="footer">
+  <div class="footer-brand">RÉALRÉAL</div>
+  <div class="footer-tagline">"비우면 자연이 채운다 — Less Is Natural™"</div>
+  <div class="footer-meta">
+    B2B → B2C 리브랜딩 전략 인포그래픽 · 2026.07 · Internal Strategy Document<br>
+    본 문서는 내부 전략 초안이며, CPO 최종 승인 전까지 대외 집행 근거로 사용하지 않습니다.
+  </div>
+</footer>
+
+<!-- ═══════ SCROLL ANIMATION ═══════ -->
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, index) => {
+      if (entry.isIntersecting) {
+        const delay = Array.from(entry.target.parentElement.children)
+          .filter(c => c.classList.contains('fade-up'))
+          .indexOf(entry.target) * 100;
+        setTimeout(() => {
+          entry.target.classList.add('visible');
+        }, Math.min(delay, 400));
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
